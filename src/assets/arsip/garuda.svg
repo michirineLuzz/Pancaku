@@ -1,0 +1,8 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 60" fill="#b32422">
+<path id="wing" d="M29 25Q18 24 2 3q-1 8 13 19L1 12q2 9 15 14L2 21q3 8 16 9L5 29q4 6 15 5L9 36q5 4 15 1l-8 5q7 1 13-3z"/>
+<use href="#wing" transform="translate(64 0) scale(-1 1)"/>
+<path d="M23 15q-2-6 5-6 4-4 13-1l-5 2 6 3-6 1 5 5-4-1 4 9H23l7-10q0-7-7-2M29 37l-7 16 6-3 4 9 4-9 6 3-7-16z"/>
+<path d="M21 22h22v9q0 8-11 13-11-5-11-13z" stroke="#fffaf1" stroke-width="2"/>
+<path d="M32 24l1.8 5.3h5.6l-4.5 3.3 1.7 5.3-4.6-3.3-4.6 3.3 1.7-5.3-4.5-3.3h5.6z" fill="#fffaf1"/>
+<path d="M11 43q21 8 42 0v4q-21 8-42 0z" stroke="#fffaf1" stroke-width="1.5"/>
+</svg>

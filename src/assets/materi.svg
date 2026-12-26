@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" stroke-linecap="round" stroke-linejoin="round">
+<!-- Ikon materi di beranda, warnanya mengikuti lambang.svg. Tiap ikon menempati kotak 100x100 -->
+
+<!-- Sejarah: gulungan naskah, segel, dan pena bulu -->
+<g stroke="#a16112" stroke-width="1.6">
+  <path fill="#fae89d" d="M20 17H64V80H20Z"/>
+  <path fill="#efc14b" stroke="none" d="M20.8 23.5H63.2V28H20.8Z"/>
+  <path fill="#fae89d" d="M14 10H70A6.75 6.75 0 0 1 70 23.5H14A6.75 6.75 0 0 1 14 10Z"/>
+  <path fill="#efc14b" stroke="none" d="M8.5 18H75.5A6 6 0 0 1 70 22.7H14A6 6 0 0 1 8.5 18Z"/>
+  <path fill="#fae89d" d="M14 77H70A6.75 6.75 0 0 1 70 90.5H14A6.75 6.75 0 0 1 14 77Z"/>
+  <path fill="#efc14b" stroke="none" d="M8.5 85H75.5A6 6 0 0 1 70 89.7H14A6 6 0 0 1 8.5 85Z"/>
+  <path fill="none" stroke-width="2.4" d="M28 36H54M28 45H48M28 54H43M28 63H38"/>
+</g>
+<path fill="#8c1512" d="M50 71 47 88 53 84.5 56 89 58 72ZM60 72 61 89 65 84.5 70 87 66 71Z"/>
+<circle cx="58" cy="69" r="8.5" fill="#c4231f" stroke="#8c1512" stroke-width="1.6"/>
+<path fill="#fae89d" d="m58 63.5 1.3 3.7 3.9.1-3.1 2.4 1.1 3.8-3.2-2.2-3.2 2.2 1.1-3.8-3.1-2.4 3.9-.1Z"/>
+<path fill="#fff" stroke="#7d96a8" stroke-width="1.6" d="M94 7C78 9 62 22 56 41L53 51 62 47C66 46 70 44 73 41L70 40.5C76 38.5 81 34 84 29L80 29C88 23 93 15 94 7Z"/>
+<path fill="#bfcfdd" d="M93 8.5C79 20 66 34 54.5 49.5L61.8 46.2C65.7 45.2 69 43.5 71 41.5L67 41C74 38.5 79 34.5 82 30L77.5 30C86 24 91.5 16.5 93 8.5Z"/>
+<path fill="none" stroke="#7d96a8" stroke-width="1.6" d="M88 14C75 25 64 37 54 50"/>
+<path fill="none" stroke="#25221e" stroke-width="2.6" d="M54 50 48 59"/>
+
+<!-- Simulasi: laptop dengan grafik dampak -->
+<g transform="translate(100)">
+  <path fill="#25221e" stroke="#25221e" stroke-width="2" d="M19 14H81Q85 14 85 18V68H15V18Q15 14 19 14Z"/>
+  <path fill="#0f6937" d="M20.5 19.5H79.5V63H20.5Z"/>
+  <path fill="#149140" d="M20.5 19.5H79.5L36 63H20.5Z"/>
+  <g stroke="#a16112" stroke-width="1.2">
+    <path fill="#efc14b" d="M27 50H35V63H27ZM40 43H48V63H40ZM53 35H61V63H53Z"/>
+    <path fill="#fae89d" stroke="none" d="M27.6 50.6H31V62.4H27.6ZM40.6 43.6H44V62.4H40.6ZM53.6 35.6H57V62.4H53.6Z"/>
+  </g>
+  <path fill="#c4231f" stroke="#8c1512" stroke-width="1.2" d="M66 26H74V63H66Z"/>
+  <path fill="none" stroke="#fff" stroke-width="2.4" d="M27 41 41 33 52 27 59 22.5"/>
+  <circle cx="27" cy="41" r="2.6" fill="#fff"/><circle cx="41" cy="33" r="2.6" fill="#fff"/><circle cx="59" cy="22.8" r="2.6" fill="#fff"/>
+  <path fill="#bfcfdd" stroke="#4f6779" stroke-width="1.6" d="M15 69H85L95 82H5Z"/>
+  <path fill="none" stroke="#4f6779" stroke-width="2" stroke-dasharray="4.5 4" stroke-linecap="butt" d="M22.25 73H77.75M14.5 77H36M64 77H85.5"/>
+  <path fill="#4f6779" d="M42 76H58L60 80H40Z"/>
+  <path fill="#7d96a8" stroke="#4f6779" stroke-width="1.6" d="M5 82H95V84Q95 87 91 87H9Q5 87 5 84Z"/>
+</g>
+
+<!-- Kuis: papan jepit dengan daftar centang dan pensil -->
+<g transform="translate(200)">
+  <path fill="#efc14b" stroke="#a16112" stroke-width="1.6" d="M17 14H69Q73 14 73 18V90Q73 94 69 94H17Q13 94 13 90V18Q13 14 17 14Z"/>
+  <path fill="#fff" stroke="#a16112" stroke-width="1.2" d="M20 21H66V87H20Z"/>
+  <path fill="#7d96a8" stroke="#4f6779" stroke-width="1.6" d="M29 13H36Q36 6 43 6T50 13H57V24H29Z"/>
+  <path fill="#bfcfdd" d="M30 14H56V18H30Z"/>
+  <circle cx="43" cy="12.5" r="2.4" fill="#25221e"/>
+  <path fill="none" stroke="#149140" stroke-width="3.4" d="m25 36 3.5 3.5L35 32M25 53l3.5 3.5L35 49M25 70l3.5 3.5L35 66"/>
+  <path fill="none" stroke="#7d96a8" stroke-width="2.6" d="M41 36H60M41 53H56M41 70H50"/>
+  <g transform="rotate(32 74 60)" stroke="#a16112" stroke-width="1.6">
+    <path fill="#c4231f" stroke="#8c1512" d="M69 27Q69 23 74 23T79 27V31H69Z"/>
+    <path fill="#bfcfdd" stroke="#4f6779" d="M69 31H79V36H69Z"/>
+    <path fill="#efc14b" d="M69 36H79V79H69Z"/>
+    <path fill="#fae89d" stroke="none" d="M69.8 36.8H72.8V79H69.8Z"/>
+    <path fill="#fcf1d4" d="M69 79H79L74 92Z"/>
+    <path fill="#25221e" stroke="none" d="M72.2 87.5H75.8L74 92.6Z"/>
+  </g>
+</g>
+</svg>
